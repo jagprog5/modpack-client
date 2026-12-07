@@ -9,7 +9,7 @@
     ]
   },
   "manifestType": "minecraftModpack",
-  "manifestVersion": 35,
+  "manifestVersion": 36,
   "name": "John's 1.12.2",
   "version": "",
   "author": "",
@@ -119,7 +119,7 @@
     },
     {
       "projectID": 238891,
-      "fileID": 2922489,
+      "fileID": 9973888,
       "required": true,
       "isLocked": false
     },
@@ -371,7 +371,7 @@
     },
     {
       "projectID": 307806,
-      "fileID": 2820815,
+      "fileID": 9955022,
       "required": true,
       "isLocked": false
     },
@@ -437,7 +437,7 @@
     },
     {
       "projectID": 363993,
-      "fileID": 8326404,
+      "fileID": 9493389,
       "required": true,
       "isLocked": false
     },
@@ -479,7 +479,7 @@
     },
     {
       "projectID": 419286,
-      "fileID": 9364527,
+      "fileID": 10090201,
       "required": true,
       "isLocked": false
     },
@@ -509,7 +509,7 @@
     },
     {
       "projectID": 508933,
-      "fileID": 9004743,
+      "fileID": 10023930,
       "required": true,
       "isLocked": false
     },
@@ -527,7 +527,7 @@
     },
     {
       "projectID": 557549,
-      "fileID": 9375443,
+      "fileID": 9641480,
       "required": true,
       "isLocked": false
     },
@@ -581,7 +581,7 @@
     },
     {
       "projectID": 898104,
-      "fileID": 8411664,
+      "fileID": 10065726,
       "required": true,
       "isLocked": false
     },

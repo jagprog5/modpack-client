@@ -42,7 +42,7 @@
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/fnars-roguelike-dungeons">Roguelike Dungeons -- Fnar's Edition (by Fnar)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/forgelin-continuous">Forgelin-Continuous (by ChAoS_UnItY_)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/fps-reducer">FPS Reducer (by bre2el)</a></li>
-<li><a href="https://www.curseforge.com/minecraft/mc-mods/fugue">Fugue (by kappa_maintainer)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/fugue">Fugue (by CleanroomMC)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/global-gamerules">Global GameRules (by GoryMoon)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/had-enough-items">Had Enough Items (by CleanroomMC)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/hammer-lib">HammerLib (by Zeith)</a></li>
@@ -58,7 +58,7 @@
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/llibrary">LLibrary (by MCModDev)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/midnight-rifting-machine">Midnight Rifting Machine (by ExistingEevee)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/mixin-booter">MixinBooter (by CleanroomMC)</a></li>
-<li><a href="https://www.curseforge.com/minecraft/mc-mods/mo-bends">Mo' Bends (by IVESIRIS)</a></li>
+<li><a href="https://www.curseforge.com/minecraft/mc-mods/mo-bends">Mo' Bends (by GoblinBob)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/mo-spells">Mo' Spells (Electroblob's Wizardry) (by windanesz)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/mob-dismemberment">Mob Dismemberment (by iChun)</a></li>
 <li><a href="https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks-unofficial">Mouse Tweaks Unofficial (by CleanroomMC)</a></li>
